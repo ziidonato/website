@@ -1,8 +1,8 @@
 ---
 title: "Software Engineering: The Great Equalizer"
 summary: "Do you really need a degree for software engineering?"
-date: 2026-12-24
-draft: true
+date: 2026-12-28
+draft: false
 ---
 
 Being unemployed, I spend a lot of time on LinkedIn, commenting on posts,
