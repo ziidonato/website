@@ -10,6 +10,9 @@ import { defineConfig } from "astro/config"
 export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
+    server: {
+      allowedHosts: ["vps"],
+    },
     build: {
       rollupOptions: {
         // CF Workers Builds caps fds at 1024, below Rollup's default 1000 ops.
